@@ -1,0 +1,7 @@
+@baseUrl = https://tarotapi.dev
+
+### 무작위 카드 한 장 · 200과 cards[0].name, cards[0].meaning_up
+GET {{baseUrl}}/api/v1/cards/random?n=1
+
+### 없는 카드 요청 · 404
+GET {{baseUrl}}/api/v1/cards/zzmissing
